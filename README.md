@@ -1,6 +1,6 @@
 # Matrix Formulas Implementation
 
-## Algorithmic Foundation Work At My Early Months Of Programming That I Used To Design Every Algorithm Myself Refusing To Do Imports In Order To Improve My Critical Thinking
+Algorithmic Foundation Work At My Early Months Of Programming That I Used To Design Every Algorithm Myself Refusing To Do Imports In Order To Improve My Critical Thinking
 
 ## Overview
 
